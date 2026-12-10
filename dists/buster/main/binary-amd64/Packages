@@ -4,6 +4,23 @@ Priority: optional
 Section: custom
 Maintainer: Sainan <sainan@calamity.inc>
 Architecture: amd64
+Version: 0.14.0
+Depends: libc6 (>= 2.35)
+Recommends: libreadline-dev
+Filename: pool/main/p/pluto/pluto.0.14.0.amd64.deb
+Size: 1405398
+MD5sum: 3f505c616cf2ed9852723ec3edee1251
+SHA1: 80f7dd2c5bddab0b474f51c96dcbc84b8142e7ca
+SHA256: 5bc010bdb28e5e64b33ed8caa66722f759782028d3afa7e098ba42a4ac6b9d8f
+SHA512: 665ced61c713696a2aa6da79bd442a33d1d4dc56d81f9e1e30bc29a586576e8bc005ec11fd313c430ab5328bf92a3035bc123f5f04a931acc70be33bd5e7e9fc
+Description: A superset of Lua 5.5 with a focus on general-purpose programming.
+
+Package: pluto
+Essential: no
+Priority: optional
+Section: custom
+Maintainer: Sainan <sainan@calamity.inc>
+Architecture: amd64
 Version: 0.13.3
 Depends: libc6 (>= 2.28)
 Recommends: libreadline-dev
